@@ -2,7 +2,7 @@
 
 A responsive, screenshot-inspired landing page for an illustrative collection of creator-approved Indian films. It is built with HTML5, CSS3, vanilla JavaScript, and two original replaceable SVG graphics in `assets/`.
 
-This is a design demo: the countdown is explicitly not an offer expiry, the ₹499/₹99 figures are illustrative only, the CTA does not collect payment, and no videos are hosted. Add real viewing or checkout links only with the creator's permission and accurate terms.
+The countdown is decorative and is not an offer expiry. The payment CTA opens the supplied SuperProfile checkout in a new tab; this site does not collect payment or host videos. Visitors are prompted to review the seller, listing, final amount, and terms on the checkout page.
 
 ## Run locally
 
