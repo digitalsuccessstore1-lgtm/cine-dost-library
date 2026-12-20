@@ -16,10 +16,3 @@ const updateCountdown = () => {
 updateCountdown();
 window.setInterval(updateCountdown, 1000);
 
-const dialog = document.querySelector('#demo-dialog');
-document.querySelector('[data-demo-checkout]').addEventListener('click', () => dialog.showModal());
-document.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
-document.querySelector('.dialog-ok').addEventListener('click', () => dialog.close());
-dialog.addEventListener('click', (event) => {
-  if (event.target === dialog) dialog.close();
-});
