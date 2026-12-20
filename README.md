@@ -1,13 +1,13 @@
-# CineDost
+# Indian 2026 — CineDost demo
 
-A responsive, static demo catalogue for creator-approved Indian independent films, documentaries, and shorts. It uses sample listings only; it does not host video files or provide playback/payment links.
+A responsive, screenshot-inspired landing page for an illustrative collection of creator-approved Indian films. It is built with HTML5, CSS3, vanilla JavaScript, and two original replaceable SVG graphics in `assets/`.
+
+This is a design demo: the countdown is explicitly not an offer expiry, the ₹499/₹99 figures are illustrative only, the CTA does not collect payment, and no videos are hosted. Add real viewing or checkout links only with the creator's permission and accurate terms.
 
 ## Run locally
 
-Open `index.html` in a browser. The page uses Google Fonts when online and falls back to system sans-serif fonts otherwise.
+Open `index.html` in a browser. Google Fonts load when online; the page falls back to system sans-serif fonts otherwise.
 
 ## Deploy
 
-The GitHub Actions workflow in `.github/workflows/pages.yml` publishes the repository to GitHub Pages on pushes to `main`. Enable **Settings → Pages → Build and deployment → GitHub Actions** if Pages is not already enabled.
-
-Use viewing links only for content you have permission to distribute, and replace the sample creator contact address before launch.
+The GitHub Actions workflow in `.github/workflows/pages.yml` publishes this static site to GitHub Pages when changes are pushed to `main`.
